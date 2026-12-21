@@ -1,6 +1,6 @@
 {
   "_comment": "Snapshot of heavy metrics taken from the profile terminal.svg. Not computed in-browser (API rate limits). Refresh manually or via a scheduled GitHub Action.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "languages": [
     {
       "name": "Rust",
